@@ -1,0 +1,105 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #fff5f8;
+}
+/* Tabs: black bar, red selected tab */
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: #111111;
+}
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 9 26;
+}
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #f5b5c4;
+    -fx-font-weight: bold;
+}
+.tab-pane .tab:hover .tab-label {
+    -fx-text-fill: white;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #e11d48;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+/* Buttons: red, darker on hover, black when pressed */
+.button {
+    -fx-background-color: #e11d48;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 7 22;
+    -fx-cursor: hand;
+}
+.button:hover   { -fx-background-color: #be123c; }
+.button:pressed { -fx-background-color: #111111; }
+/* Input fields: white with pink border, red when focused */
+.text-field, .combo-box, .date-picker, .text-area {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #f9b8c8;
+    -fx-border-radius: 8;
+    -fx-padding: 2 4;
+    -fx-text-fill: #111111;
+}
+.text-field:focused, .combo-box:focused, .date-picker:focused, .text-area:focused {
+    -fx-border-color: #e11d48;
+}
+/* Tables: black header, pink selection */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #f9b8c8;
+    -fx-border-radius: 10;
+}
+.table-view .column-header-background {
+    -fx-background-color: #111111;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #111111;
+    -fx-border-color: #2a2a2a;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.table-row-cell {
+    -fx-background-color: white;
+}
+.table-row-cell:odd {
+    -fx-background-color: #fff5f8;
+}
+.table-row-cell:hover {
+    -fx-background-color: #ffe4ec;
+}
+.table-row-cell:selected {
+    -fx-background-color: #ffc9d8;
+}
+.table-row-cell:selected .text {
+    -fx-fill: #9f1239;
+}
+.table-cell {
+    -fx-text-fill: #111111;
+}
+/* Labels */
+.label {
+    -fx-text-fill: #111111;
+}
+/* Progress bars and charts, if the Analytics tab uses them */
+.progress-bar > .bar {
+    -fx-background-color: #e11d48;
+}
+.progress-bar > .track {
+    -fx-background-color: #ffe4ec;
+}
+.default-color0.chart-bar { -fx-bar-fill: #e11d48; }
+.default-color1.chart-bar { -fx-bar-fill: #111111; }
+.default-color2.chart-bar { -fx-bar-fill: #f9a8bd; }
